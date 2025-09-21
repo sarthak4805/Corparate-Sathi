@@ -1,0 +1,13 @@
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(12px);
+  transition: all .6s ease-in-out;
+}
+.reveal.show {
+  opacity: 1;
+  transform: translateY(0);
+}
